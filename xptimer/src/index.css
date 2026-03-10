@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  background: #050914;
+}
+
+.panel {
+  @apply p-5 rounded-2xl border border-slate-800/80 bg-slate-900/60 backdrop-blur;
+}
+.glass {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.03), 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+.btn-primary {
+  @apply px-3 py-2 rounded-xl bg-teal-500 text-slate-950 font-semibold hover:-translate-y-0.5 transition;
+}
+.btn-accent {
+  @apply px-3 py-2 rounded-xl bg-amber-400 text-slate-950 font-semibold;
+}
+.btn-ghost {
+  @apply px-3 py-2 rounded-xl border border-slate-800 text-slate-200;
+}
+.input {
+  @apply w-full px-3 py-2 rounded-xl bg-slate-900/70 border border-slate-800 text-white placeholder-slate-500;
+}
+.tag {
+  @apply text-xs uppercase tracking-wide px-2 py-1 rounded-full bg-slate-800 text-teal-200;
+}
+
