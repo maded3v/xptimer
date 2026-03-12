@@ -8,4 +8,8 @@ script = ""
 [[actions]]
 name = "Run"
 icon = "run"
-command = "npm run dev"
+command = '''
+cd C:\Users\MAG\Desktop\Projects\made_dev\xptimer\xptimer
+npm run build
+npx electron .
+'''

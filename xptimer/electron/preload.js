@@ -1,5 +1,8 @@
-const { contextBridge } = require("electron");
+const { contextBridge, ipcRenderer } = require("electron");
 
-contextBridge.exposeInMainWorld("xpTimer", {
-  version: "1.0",
+contextBridge.exposeInMainWorld("electronAPI", {
+  readState: () => ipcRenderer.invoke("read-state"),
+  writeState: (state) => ipcRenderer.invoke("write-state", state),
+  openLogsFolder: () => ipcRenderer.invoke("open-logs-folder"),
+  openHistory: () => ipcRenderer.invoke("open-history"),
 });
